@@ -6,6 +6,6 @@
 
 ### Error: FutureWarning: elementwise comparison failed; 
 "FutureWarning: elementwise comparison failed; returning scalar instead, but in the future will perform elementwise comparison, if self._edgecolors_original != str('face'):"
-* python matplotlib module needs to be updated?
+* python matplotlib module needs to be updated
 * error seen for old version of matplotlib, 1.4.0, on linux
 * for anaconda python, run "conda update matplotlib"
