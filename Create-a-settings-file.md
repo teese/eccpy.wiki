@@ -13,9 +13,9 @@ All aspects of the program are controlled via a single excel settings file, allo
 
 Your controls are divided into three tabs:
 * settings
- * list of user-defined parameters for curve fitting, etc.
+ * user-defined parameters controlling the curve fitting and automatic evaluation functions
 * files
- * list of files to be analysed
+ * files to be analysed
 * samplenames
  * short sample names, sample ordering, and sample to be used for normalisation
 
