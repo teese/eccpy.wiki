@@ -1,17 +1,16 @@
-A common problem with windows is that the operating system does not know where the python.exe file is located. 
+Windows often has problems locating the python.exe file. 
 
-typing:
+running:
 
 `python setup.py`
 
-into the console will yield:
+in the command prompt should install ECCpy. However if windows can't locate python.exe, you will receive the following error::
 
-`'python' is not recognized as an internal or external command,
-operable program or batch file.`
+`'python' is not recognized as an internal or external command, operable program or batch file.`
 
 SOLUTIONS:
 * manually add the location of python.exe to the windows environmental variables (see instructions below).
-* in the console, always use full path to the python.exe file. For example, run `"C:\Anaconda3\python.exe" setup.py` instead of `python python_script.py`,
+* in the command prompt, always use full path to the python.exe file. For example, run `"C:\Anaconda3\python.exe" setup.py` instead of `python setup.py`,
 
 MANUALLY ADDING THE LOCATION OF PYTHON.EXE TO WINDOWS ENVIRONMENTAL VARIABLES
 
