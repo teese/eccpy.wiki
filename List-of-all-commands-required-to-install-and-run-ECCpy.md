@@ -1,15 +1,16 @@
-DON'T PANIC!
+TIP: DON'T PANIC!
 
-DOS BASICS
+**DOS BASICS**
+* [7 ways to open the command prompt in Windows](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)
 * `D:` (migrates to drive D:)
 * `cd foldertoenter` (enters the folder. You can also add the path, e.g. `cd D:\EC50_data\ECCpy_program`)
 * `cd..` (goes up one folder)
 
-SETUP ECCpy
+**SETUP ECCpy**
 * `python setup.py develop`
  * runs a setup program that allows the "import eccpy" statement in python
 
-GIT
+**GIT**
 * `git clone https://github.com/teese/eccpy.git`
  * downloads ECCpy from the GitHub server into a new folder, "eccpy"
  * should be run in the directory where you want the eccpy program to be saved
