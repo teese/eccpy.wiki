@@ -16,3 +16,5 @@
 * TIP: run `conda install MODULENAME` to install any modules that seem to be missing
 * TIP: close and restart the juypter/ipython notebook after updating python modules
 * TIP: if you are not using anaconda python, similar commands exist for pip, e.g. `pip install pandas --upgrade`
+
+### NEXT STEP : [[Setup file directories]]
