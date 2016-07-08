@@ -9,6 +9,7 @@ Installation:
 * TIP: many online videos are available showing step-by-step python installation ([Link](https://www.youtube.com/watch?v=KH2yIk03jFc))
 
 Testing:
+![Windows_system32_cmd_test_python](https://github.com/teese/eccpy/blob/master/docs/images/Windows_system32_cmd_test_python.exe.png)
 * open up a command-line console
  * (in Windows) type `cmd.exe` in the start menu search box. Hit enter.
 * type `python --version`
