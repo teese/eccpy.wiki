@@ -14,7 +14,7 @@ git is a convenient method to apply ECCpy updates and switch between versions, b
 
 * install git
 * test git
- * open the command prompt (in Windows, type cmd.exe in the start menu search box. Hit enter.)
+ * open the [[command prompt|List of all commands required to install and run ECCpy]]
  * run `git status`. If git is installed correctly, you should see a list of git commands. If you get the error `'git' is not recognized as a an internal or external command`, add git to the environmental variables as described in the wiki page [[Setup windows environmental variables|Setup windows environmental variables]].
 * run `git clone https://github.com/teese/eccpy.git`
  * in the command prompt, navigate to the folder where you want ECCpy to be installed (e.g. D:\EC50_data\ECCpy_program)
@@ -29,7 +29,7 @@ git is a convenient method to apply ECCpy updates and switch between versions, b
  * run `git checkout COMMIT_HASH_NUMBER` as described in the [Altlassian tutorial "undoing-changes"](https://www.atlassian.com/git/tutorials/undoing-changes)
 
 **RUN SETUP.PY**
-* open the command prompt (in Windows, type cmd.exe in the start menu search box. Hit enter.)
+* open the [[command prompt|List of all commands required to install and run ECCpy]]
 * navigate to the "eccpy" folder where the program is installed. This should contain a file "setup.py".
 * run `python setup.py develop`.
 * If successful, `Finished processing dependencies for eccpy` should be displayed.
