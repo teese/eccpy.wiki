@@ -1,0 +1,26 @@
+A common problem with windows is that the operating system does not know where the python.exe file is located. 
+
+typing:
+
+`python setup.py`
+
+into the console will yield:
+
+`'python' is not recognized as an internal or external command,
+operable program or batch file.`
+
+SOLUTIONS:
+* manually add the location of python.exe to the windows environmental variables (see instructions below).
+* in the console, always use full path to the python.exe file. For example, run `"C:\Anaconda3\python.exe" setup.py` instead of `python python_script.py`,
+
+MANUALLY ADDING THE LOCATION OF PYTHON.EXE TO WINDOWS ENVIRONMENTAL VARIABLES
+
+* First copy the folder containing the the relevant exe files
+  * for anaconda python, this is currently C:\Anaconda3
+  * if not, search for python.exe in your computer, right-click and "open folder location". Copy the folder address into a text file.
+* add folder to list of environmental variables (My Computer ‣ Properties ‣ Advanced ‣ Environment Variables)
+* follow the instructions online e.g. for windows 7 [link to geekswithblogs.net](http://geekswithblogs.net/renso/archive/2009/10/21/how-to-set-the-windows-path-in-windows-7.aspx), [link to aaronstannard blog](http://www.aaronstannard.com/post/2012/08/17/How-to-Setup-a-Proper-Python-Environment-on-Windows.aspx)
+ * TIP: If your folder names have spaces, you should put the path in quotation marks. Do NOT put any spaces between paths.
+ * TIP: if it still doesn't work after adding to USER Path, try the SYSTEM path (requires admin privileges)
+ * EXAMPLES: `"C:\Program Files\NCBI\blast-2.2.28+\bin";"C:\Program Files (x86)\Java\jre7\bin";C:\Anaconda3;`
+* further instructions are available from the [python 3 documentation](https://docs.python.org/3.4/using/windows.html)
