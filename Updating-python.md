@@ -1,3 +1,4 @@
+**UPDATING ANACONDA PYTHON AND ASSOCIATED MODULES**
 * open the [[command prompt|List of all commands required to install and run ECCpy]]
 * run `conda update conda`
  * a list of modules should appear, which will be installed or updated in order to obtain the latest anaconda version. NOTE this may replace the current version of python with a newer version.
