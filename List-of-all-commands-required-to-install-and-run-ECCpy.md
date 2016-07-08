@@ -1,7 +1,7 @@
 **DOS BASICS**
 * How to open the command prompt in Windows
- * type `cmd.exe` in the start menu search box.
- * Hit enter.
+ * type `cmd` in the start menu search box.
+ * Hit enter to open `cmd.exe`.
  * Breathe deeply.
  * For further methods including Windows 8 see [link](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)
 * `D:` (migrates to drive D:)
