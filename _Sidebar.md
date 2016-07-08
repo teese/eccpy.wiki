@@ -1,7 +1,12 @@
 **ECCpy Installation**
-* [[Install python 3]]
-* [[Update anaconda python]]
-* [[Setup windows environmental variables]]
+* [[Installing python]]
+* [[Updating python]]
+* [[Win environmental variables]]
 * [[Setup file directories]]
-* [[Downloading and installing ECCpy]]
-* [[Run setup.py]]
+* [[Installing ECCpy]]
+
+**Using ECCpy**
+* [[ECCpy usage snapshot]]
+
+**Troubleshooting**
+* [[Troubleshooting]]
