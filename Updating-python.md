@@ -3,6 +3,7 @@
 * run `conda update conda`
  * a list of modules should appear, which will be installed or updated in order to obtain the latest anaconda version. NOTE this may replace the current version of python with a newer version.
  * type `y` to proceed with the update
+* NOTE: `conda update python` would update python to the latest version. However to maximise compatibility issues we recommend updating pandas instead (see below), and using whichever python version is automatically installed as a dependency.
 * run `conda update scipy`
  * a list of modules to update should appear
  * type `y` to proceed with the update
