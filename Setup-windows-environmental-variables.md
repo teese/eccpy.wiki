@@ -18,7 +18,7 @@ MANUALLY ADDING THE LOCATION OF PYTHON.EXE TO WINDOWS ENVIRONMENTAL VARIABLES
   * for anaconda python, this is currently C:\Anaconda3
   * if not, search for python.exe in your computer, right-click and "open folder location". Copy the folder address into a text file.
 * add folder to list of environmental variables (My Computer ‣ Properties ‣ Advanced ‣ Environment Variables)
-* follow the instructions online e.g. for windows 7 [link to geekswithblogs.net](http://geekswithblogs.net/renso/archive/2009/10/21/how-to-set-the-windows-path-in-windows-7.aspx), [link to aaronstannard blog](http://www.aaronstannard.com/post/2012/08/17/How-to-Setup-a-Proper-Python-Environment-on-Windows.aspx)
+* follow the instructions online at [geekswithblogs.net](http://geekswithblogs.net/renso/archive/2009/10/21/how-to-set-the-windows-path-in-windows-7.aspx), [aaronstannard](http://www.aaronstannard.com/post/2012/08/17/How-to-Setup-a-Proper-Python-Environment-on-Windows.aspx), or elsewhere.
  * TIP: If your folder names have spaces, you should put the path in quotation marks. Do NOT put any spaces between paths.
  * TIP: if it still doesn't work after adding to USER Path, try the SYSTEM path (requires admin privileges)
  * EXAMPLES: `"C:\Program Files\NCBI\blast-2.2.28+\bin";"C:\Program Files (x86)\Java\jre7\bin";C:\Anaconda3;`
