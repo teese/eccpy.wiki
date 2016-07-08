@@ -6,13 +6,13 @@ TIP: DON'T PANIC!
 * `cd foldertoenter` (enters the folder. You can also add the path, e.g. `cd D:\EC50_data\ECCpy_program`)
 * `cd..` (goes up one folder)
 
-**SETUP ECCpy**
+**SETUP ECCPY**
 * `python setup.py develop`
  * runs a setup program that allows the "import eccpy" statement in python
 
 **GIT**
 * `git clone https://github.com/teese/eccpy.git`
- * downloads ECCpy from the GitHub server into a new folder, "eccpy"
+ * downloads ECCpy from the GitHub server into a new subfolder, "eccpy"
  * should be run in the directory where you want the eccpy program to be saved
 * `git pull`
  * updates ECCpy by downloading the latest version from the GitHub server.
