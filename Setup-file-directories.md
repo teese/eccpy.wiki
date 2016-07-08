@@ -1,13 +1,16 @@
-The ECCpy program itself is very small, and can be stored in the same location as the datafiles.
-
-An example setup of files would be as follows:
-
+TYPICAL FOLDER SETUP: CREATE THE FOLLOWING FOLDERS IN A SINGLE DIRECTORY
 * ECCpy_program
  * contains the python scripts
 * settings_file_and_analysed_output
  * contains the excel settings file that controls ECCpy
- * contains also the output from analysis scripts that compare results between different days. ECCpy will create a subfolder called "analysed", and a second subfolder with the date (e.g. 20160708)
+ * contains also the output from analysis scripts that compare results between different days. ECCpy will create a sub-folder called "analysed", and a second subfolder with the date (e.g. 20160708)
 * input_datafiles
- * contains all files with dose and response values
+ * contains all input files with dose and response values (text, excel, microplate reader output, etc)
 * output_curvefit
- * contains all fitted curves, in folders created by ECCpy curvefit
+ * contains all fitted curves, in folders created by ECCpy curvefit program
+
+REGARDING FILESIZES
+* the ECCpy program itself is small (<10MB, even with templates and wiki images)
+* the input filesizes are usually small
+* the curvefit outputs are larger, ~8MB for an experiment with 32 fitted curves.
+* the analysis outputs (in the settings folder) are small, <2MB
