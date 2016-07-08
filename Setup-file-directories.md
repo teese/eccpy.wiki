@@ -18,3 +18,5 @@ REGARDING FILESIZES
 * the input filesizes are usually small
 * the curvefit outputs are larger, ~8MB for an experiment with 32 fitted curves.
 * the analysis outputs (in the settings folder) are small, <2MB
+
+### NEXT STEP [[Downloading ECCpy]]
