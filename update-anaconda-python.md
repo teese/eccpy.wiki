@@ -3,13 +3,13 @@
 * run `conda update conda`
  * a list of modules should appear, which will be installed or updated in order to obtain the latest anaconda version. NOTE this may replace the current version of python with a newer version.
  * type `y` to proceed with the update
-* run `conda update pandas`
- * a list of modules to update should appear
- * type `y` to proceed with the update
 * run `conda update scipy`
  * a list of modules to update should appear
  * type `y` to proceed with the update
 * run `conda update matplotlib`
+ * a list of modules to update should appear
+ * type `y` to proceed with the update
+* run `conda update pandas`
  * a list of modules to update should appear
  * type `y` to proceed with the update
 * TIP: close and restart the juypter/ipython notebook after updating python modules
