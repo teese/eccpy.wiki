@@ -7,10 +7,16 @@ DOS BASICS
 
 SETUP ECCpy
 * `python setup.py develop`
+ * runs a setup program that allows the "import eccpy" statement in python
 
 GIT
+* `git clone https://github.com/teese/eccpy.git`
+ * downloads ECCpy from the GitHub server into a new folder, "eccpy"
+ * should be run in the directory where you want the eccpy program to be saved
 * `git pull`
- * when in the ECCpy program folder, will download latest version from GitHub, and stash a backup of the old version in case you want to revert to it later
+ * updates ECCpy by downloading the latest version from the GitHub server.
+ * needs to be run in the ECCpy program folder
+ * will stash a backup of the old ECCpy versions, in case you want to revert to a particular version later
 * `git reset --hard origin/master`
  * used when `git pull` doesn't seem to overwrite the local version of the ECCpy script
  * completely replaces ECCpy on your local computer with the latest version from GitHub
