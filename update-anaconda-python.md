@@ -1,0 +1,13 @@
+* open up a command-line console
+ * (in Windows) type cmd.exe in the start menu search box. Hit enter.
+* run `conda update conda`
+ * a list of modules should appear, which will be installed or updated in order to obtain the latest anaconda version. NOTE this may replace the current version of python with a newer version.
+ * type `y` to proceed with the update
+* run `conda update pandas`
+ * a list of modules to update should appear
+ * type `y` to proceed with the update
+* run `conda update scipy`
+ * a list of modules to update should appear
+ * type `y` to proceed with the update
+* TIP: close and restart the juypter/ipython notebook after updating python modules
+* TIP: if you are not using anaconda python, similar commands exist for pip, e.g. `pip install pandas --upgrade`
