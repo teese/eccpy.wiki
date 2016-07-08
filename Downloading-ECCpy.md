@@ -33,3 +33,5 @@ git is a command-line method to install and update ECCpy. It avoids the fuss of 
  * if the ECCpy fails to update after the pull command, run `git reset --hard origin/master`
 * TO REVERT TO A PREVIOUS VERSION OF ECCPY
  * run `git checkout COMMIT_HASH_NUMBER` as described in the [Altlassian tutorial "undoing-changes"](https://www.atlassian.com/git/tutorials/undoing-changes)
+
+### NEXT STEP: [[Installing ECCpy]]
