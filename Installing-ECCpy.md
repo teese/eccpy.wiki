@@ -7,3 +7,5 @@
  * in python, you should be able to use the `import eccpy` statement
 
 ![python_setup.py](https://github.com/teese/eccpy/blob/master/docs/images/python_setup-py_develop.png)
+
+### NEXT STEP [[Create a settings file]]
