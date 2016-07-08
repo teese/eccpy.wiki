@@ -1,8 +1,9 @@
 **DOS BASICS**
-* [7 ways to open the command prompt in Windows](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)
+* How to open the command prompt in Windows
  * type `cmd.exe` in the start menu search box.
  * Hit enter.
  * Breathe deeply.
+ * For further methods including Windows 8 see [link](http://www.digitalcitizen.life/7-ways-launch-command-prompt-windows-7-windows-8)
 * `D:` (migrates to drive D:)
 * `cd foldertoenter` (enters the folder. You can also add the path, e.g. `cd D:\EC50_data\ECCpy_program`)
 * `cd..` (goes up one folder)
