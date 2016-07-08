@@ -1,6 +1,6 @@
 Python is a programming language that is powerful but easy to learn. It is free, platform-independent, and particularly popular among engineers and scientists.
 
-To run ECCpy we recommend the Anaconda python distribution. This includes all necessary modules (numpy, scipy, pandas, matplotlib).
+To run ECCpy we recommend the Anaconda python distribution. This includes all necessary modules (numpy, scipy, pandas, matplotlib). If you already have python 3 installed, you could also install and update these modules separately.
 
 **Python 3 Installation:**
 * find the "Anaconda Python" download page
@@ -19,3 +19,6 @@ To run ECCpy we recommend the Anaconda python distribution. This includes all ne
  * copy the full path `C:\Anaconda3\python.exe`
  * paste into the console (right-click, "paste"), hit enter
   * if python starts, and the python prompt is shown `>>>`, python is installed correctly, but windows environmental variables do not correctly point to the python exe file. Follow instructions on "setup windows environmental variables".
+
+**Python 3 Update:**
+* `conda update python` would be the command to update to the latest version. However to avoid compatibility issues we would recommend updating the python pandas module instead (`conda update pandas`).
