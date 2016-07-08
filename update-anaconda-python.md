@@ -9,5 +9,8 @@
 * run `conda update scipy`
  * a list of modules to update should appear
  * type `y` to proceed with the update
+* run `conda update matplotlib`
+ * a list of modules to update should appear
+ * type `y` to proceed with the update
 * TIP: close and restart the juypter/ipython notebook after updating python modules
 * TIP: if you are not using anaconda python, similar commands exist for pip, e.g. `pip install pandas --upgrade`
