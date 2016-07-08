@@ -9,8 +9,7 @@ To run ECCpy we recommend the Anaconda python distribution. This includes all ne
 * TIP: many online videos are available showing step-by-step python installation ([Link](https://www.youtube.com/watch?v=KH2yIk03jFc))
 
 **Python 3 Test:**
-* open up a command-line console
- * (in Windows) type `cmd.exe` in the start menu search box. Hit enter.
+* open the [[command prompt|List of all commands required to install and run ECCpy]]
 * type `python --version`
 * if the output includes a version number, python is correctly installed
 ![Windows_system32_cmd_test_python](https://github.com/teese/eccpy/blob/master/docs/images/Windows_system32_cmd_test_python.exe.png)
