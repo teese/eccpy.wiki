@@ -19,5 +19,4 @@ To run ECCpy we recommend installing the Anaconda python distribution. This incl
  * paste into the console (right-click, "paste"), hit enter
   * if python starts, and the python prompt is shown `>>>`, python is installed correctly, but windows environmental variables do not correctly point to the python exe file. Follow instructions on "setup windows environmental variables".
 
-**Python 3 Update:**
-* `conda update python` would be the command to update to the latest version. However to avoid compatibility issues we would recommend updating the python pandas module instead (`conda update pandas`).
+### NEXT STEP: [[Updating python]]
