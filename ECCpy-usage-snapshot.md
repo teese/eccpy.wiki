@@ -1,5 +1,3 @@
-#ECCpy usage snapshot.#
-<br />
 Here a dataset is examined that consists of four samples and a control. An LD50 experiment is repeated over three days.
 (code for generating this example is shown below)<br />
 ![generated_dot_plots_lgd_right](https://github.com/teese/eccpy/blob/master/docs/images/generated_dot_plots_lgd_right.png)
