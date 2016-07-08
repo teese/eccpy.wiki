@@ -9,6 +9,9 @@ TYPICAL FOLDER SETUP: CREATE THE FOLLOWING FOLDERS IN A SINGLE DIRECTORY
 * output_curvefit
  * contains all fitted curves, in folders created by ECCpy curvefit program
 
+![folder example](https://github.com/teese/eccpy/blob/master/docs/images/EC50_data_folder.png)
+
+
 REGARDING FILESIZES
 * the ECCpy program itself is small (<10MB, even with templates and wiki images)
 * the input filesizes are usually small
