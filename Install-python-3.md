@@ -1,20 +1,19 @@
-Python is a cross-platform programming language that is popular among engineers and scientists.
+Python is a programming language that is powerful but easy to learn. It is free, platform-independent, and particularly popular among engineers and scientists.
 
-For users new to python, we recommend installing the Anaconda python distribution. This includes all necessary modules required by ECCpy (numpy, scipy, pandas, matplotlib).
+To run ECCpy we recommend the Anaconda python distribution. This includes all necessary modules (numpy, scipy, pandas, matplotlib).
 
-Installation:
-* look for "Anaconda Python" in a search engine
+**Python 3 Installation:**
+* find the "Anaconda Python" download page
 * download python 3 (e.g. python 3.5)
 * install (as administrator, if necessary)
 * TIP: many online videos are available showing step-by-step python installation ([Link](https://www.youtube.com/watch?v=KH2yIk03jFc))
 
-Testing:
-
-![Windows_system32_cmd_test_python](https://github.com/teese/eccpy/blob/master/docs/images/Windows_system32_cmd_test_python.exe.png)
+**Python 3 Test:**
 * open up a command-line console
  * (in Windows) type `cmd.exe` in the start menu search box. Hit enter.
 * type `python --version`
 * if the output includes a version number, python is correctly installed
+![Windows_system32_cmd_test_python](https://github.com/teese/eccpy/blob/master/docs/images/Windows_system32_cmd_test_python.exe.png)
 * if the output is `python is not recognized as a an internal or external command`
  * find the python exe file (typically `C:\Anaconda3\python.exe`)
  * copy the full path `C:\Anaconda3\python.exe`
