@@ -8,6 +8,10 @@
 * [[Downloading ECCpy]]
 * [[Installing ECCpy]]
 
+**Getting started with ECCpy**
+* [[Create a settings file]]
+* [[Add data locations]]
+
 **Using ECCpy**
 * [[ECCpy usage snapshot]]
 
