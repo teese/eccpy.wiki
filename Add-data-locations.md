@@ -4,6 +4,7 @@
 * find the "examples" folder in the"eccpy" folder where the program is installed, (e.g. D:\EC50\ECCpy_program\eccpy\examples)
 * copy the three example datafiles to a location on your computer
 * in your settings excel file, change the "input file directory" folder. Add a desired "output file directory" folder.
+* move on to the next step, [[Adjust user settings]]
 
 ### Your datafiles
 * move/copy your files containing dose and response data to your "input_datafile" directory
@@ -16,3 +17,5 @@
  * "response dataformat" : this text string depends on your input data format
 * NOTE: for further details regarding the "files" tab, see the "explanations" tab
 * NOTE: colours and formatting will be ignored
+
+### NEXT STEP: [[Adjust user settings]]
