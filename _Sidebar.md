@@ -1,3 +1,5 @@
+![ECCpy logo](https://github.com/teese/eccpy/blob/master/docs/logo/ECCpy_logo.png)
+
 **ECCpy Installation**
 * [[Installing python]]
 * [[Updating python]]
