@@ -10,6 +10,6 @@
  * b) correct curvefitting, but good data is improperly labelled as "data_needs_checking" (label indicating bad data).
 
 ## How to determine the correct values?
-* play around with the settings using the test datafiles
+* run ECCpy on the test datafiles and play around with the settings
 * read the detailed notes for each variable in the excel settings file
 * if you're completely lost, send us an email containing example data
