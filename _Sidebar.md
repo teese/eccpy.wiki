@@ -12,7 +12,7 @@
 * [[Create a settings file]]
 * [[Add data locations]]
 * [[Adjust user settings]]
-
+* [[Adjust samplenames]]
 
 **Using ECCpy**
 * [[ECCpy usage snapshot]]
