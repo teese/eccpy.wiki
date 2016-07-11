@@ -1,4 +1,11 @@
 ![settings files](https://github.com/teese/eccpy/blob/master/docs/images/ECCpy_settings_template_files.png)
+
+### Test datafiles
+* find the "examples" folder in the"eccpy" folder where the program is installed, (e.g. D:\EC50\ECCpy_program\eccpy\examples)
+* copy the three example datafiles to a location on your computer
+* in your settings excel file, change the "input file directory" folder. Add a desired "output file directory" folder.
+
+### Your datafiles
 * move/copy your files containing dose and response data to your "input_datafile" directory
 * fill out the files tab of the settings excel file
  * "input file directory" / "output file directory" : paste folder path
