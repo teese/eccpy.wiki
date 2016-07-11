@@ -7,16 +7,12 @@
 * copy to your desired folder and rename
 ![settings copied, renamed](https://github.com/teese/eccpy/blob/master/docs/images/My_ECCpy_Settings.png)
 
-### The ECCpy settings file : your combined keys, ignition, steering wheel and gearbox
-
-All aspects of the program are controlled via a single excel settings file, allowing ECCpy to be run without any command-line input.
-
-Your controls are divided into three tabs:
+Tabs in the settings file:
 * settings
- * user-defined parameters controlling the curve fitting and automatic evaluation functions
+ * user-defined parameters (dose units, minimum rsquared value, etc)
 * files
  * files to be analysed
 * samplenames
- * short sample names, sample ordering, and sample to be used for normalisation
+ * sample order in figures, control sample used for normalisation, etc.
 
-The explanations tab contains tips and help regarding the columns
+The explanations tab contains tips and help regarding the columns.
