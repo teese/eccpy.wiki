@@ -11,6 +11,8 @@
 **Getting started with ECCpy**
 * [[Create a settings file]]
 * [[Add data locations]]
+* [[Adjust user settings]]
+
 
 **Using ECCpy**
 * [[ECCpy usage snapshot]]
