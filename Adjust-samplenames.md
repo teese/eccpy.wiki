@@ -5,7 +5,8 @@
 * move on to the next step, 
 
 ### Your datafiles
-* additions to the samplenames tab are OPTIONAL.
+* NOTE: adjusting the samplenames tab is OPTIONAL.
+
 To alter sample order, and sample names:
 * get a complete list of your samples
  * run the gatherer script once
