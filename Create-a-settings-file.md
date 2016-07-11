@@ -16,3 +16,5 @@ Tabs in the settings file:
  * sample order in figures, control sample used for normalisation, etc.
 
 The explanations tab contains tips and help regarding the columns.
+
+### NEXT STEP: [[Add data locations]]
