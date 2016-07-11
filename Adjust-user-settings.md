@@ -12,4 +12,4 @@
 ## How to determine the correct values?
 * play around with the settings using the test datafiles
 * read the detailed notes for each variable in the excel settings file
-* if you're completely lost, send us an email.
+* if you're completely lost, send us an email containing example data
