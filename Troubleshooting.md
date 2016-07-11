@@ -9,3 +9,7 @@
 * python matplotlib module needs to be updated
 * error seen for old version of matplotlib, 1.4.0, on linux
 * for anaconda python, run "conda update matplotlib"
+
+### Figure axes missing (in pdf files)
+* some pdf-viewers have problems reading the pdfs created by ECCpy in python.
+* try another PDF viewer.
