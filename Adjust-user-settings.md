@@ -13,3 +13,5 @@
 * run ECCpy on the test datafiles and play around with the settings
 * read the detailed notes for each variable in the excel settings file
 * if you're completely lost, send us an email containing example data ([link to GitHub profile](https://github.com/teese))
+
+### NEXT STEP: [[Adjust samplenames]]
