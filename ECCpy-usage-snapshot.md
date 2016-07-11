@@ -31,13 +31,13 @@ In some cases, the the curve itself is annotated in red to show why the data qua
 <br /><br />
 
 The results from all three days can be compared with the run_analysis program. First mark "run_analysis" in the excel settings file as "TRUE":
-![run_analysis_settings](https://github.com/teese/eccpy/blob/master/docs/images/run_analysis_settings.png)
+![run_gatherer_settings](https://github.com/teese/eccpy/blob/master/docs/images/run_analysis_settings.png)
 <br /><br />
 run_analysis in python or the ipython/jupyter notebook.
 ```
 import eccpy
 settings = r"D:\data\ECCpy_settings.xlsx"
-eccpy.run_analysis(settings)
+eccpy.run_gatherer(settings)
 ```
 <br />
 The analysis program combines all high-quality EC50 values from the selected experiments, and presents the data as a barchart and scatter plot.
