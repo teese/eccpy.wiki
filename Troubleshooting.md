@@ -1,3 +1,8 @@
+### ImportError: No module named setuptools
+* the python module setuptools sets up the "import eccpy" command.
+* setuptools should be included in most scientific python packages, such as Anaconda python 3.5. 
+* check the python installation, or install setuptools separately
+
 ### Error: "'module' object has no attribute 'to_numeric'"
 * python pandas module needs to be updated
 * this error was seen on an old version, 0.15.0
