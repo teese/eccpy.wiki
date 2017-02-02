@@ -18,3 +18,7 @@
 ### Figure axes missing (in pdf files)
 * some pdf-viewers have problems reading the pdfs created by ECCpy in python.
 * try another PDF viewer.
+
+### Int is not subscriptable
+* this error occurs when you use numbers as sample names
+* add an underscore to your sample names to convert them to text (e.g. 32 -> 32_)
