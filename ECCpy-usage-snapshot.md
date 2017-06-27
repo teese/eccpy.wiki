@@ -49,8 +49,11 @@ The compare_raw program goes through all the EC50 values calculated for the sele
 samples = ["control", "sample1"]
 eccpy.compare_rawdata(settings_excel_file, samples)
 ```
+
 ![20160527_0_compare_raw](https://github.com/teese/eccpy/blob/master/docs/images/20160527_0_compare_raw.png)
 <br /><br />
+
+
  **Code to generate an example dataset for analysis.**<br />
 
 ```
