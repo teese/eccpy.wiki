@@ -16,6 +16,7 @@
 
 **Using ECCpy**
 * [[ECCpy usage snapshot]]
+* [[The simplest data input]]
 
 **Troubleshooting**
 * [[Troubleshooting]]
