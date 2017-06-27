@@ -1,3 +1,8 @@
+Want a really simple method to input EC50 data, without programming or hassle?
+
+The "eccpy|xlsx|generic|vertical" is our name for the simplest input format. You open an excel template, paste in your data values, and then automatically calculate, combine and compare EC50 values with eccpy.
+
+### Method
 * Get the excel input data template
   * find the eccpy folder (where you installed or unpacked eccpy)
   * copy and rename eccpy\templates\eccpy-xlsx-generic-vertical_template.xlsx
@@ -9,8 +14,8 @@
 * write your sample names at the top
   * these sample names are used to name output files. Don't write anything here you wouldn't put in a filename.
   * avoid symbols (&%$§) and non-ASCII characters (äöüæß). A period (.) should also be avoided.
-  * eccpy can narmalise data from samples against a control (which can have any name). However if you don't have a control, it's not necessary.
-  * if you have replicates that you want combined, give them EXACTLY the same name
+  * eccpy can normalise data from samples against a control (which can have any name). However if you don't have a control, it's not necessary.
+  * if you have replicates that you want combined, give them EXACTLY the same name in each input file, and in the input files for different days or replicates.
     * "sample_1", "sample_1"
   * if you have replicates that you want to examine separately, give them unique names
     * "sample_1_replicate_1", "sample_1_replicate_2"
