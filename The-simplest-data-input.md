@@ -41,7 +41,7 @@ settings = r"D:\data\ECCpy_settings.xlsx"
 eccpy.run_curvefit(settings)
 ```
 * TIP: start with only YOUR BEST DATA, which gives you perfect sigmoidal curves
-* follow the tips in [Adjust user settings] until eccpy filtering and curve-fitting works correctly. If you have trouble understanding the user settings, play around with them using the generated data as shown in the [ECCpy usage snapshot], before applying them to your own data.
+* follow the tips in [[Adjust user settings]] until eccpy filtering and curve-fitting works correctly. If you have trouble understanding the user settings, play around with them using the generated data as shown in the [[ECCpy usage snapshot]], before applying them to your own data.
 * when the analysis is working for a single input file, test the gathering and combination of multiple experiments (different days or replicates) in eccpy with the "run_gatherer" command
 ```
 import eccpy
