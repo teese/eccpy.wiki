@@ -41,8 +41,10 @@ eccpy.run_gatherer(settings)
 ```
 <br />
 The analysis program combines all high-quality EC50 values from the selected experiments, and presents the data as a barchart and scatter plot.
+
 ![analysis_output_figures](https://github.com/teese/eccpy/blob/master/docs/images/analysis_output_figures.png)
 <br /><br />
+
 The compare_raw program goes through all the EC50 values calculated for the selected experiments, and compares the raw data curves for the selected samples.
 ```
 # define which samples you want to compare, across all experiments
