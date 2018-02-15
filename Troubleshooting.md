@@ -26,6 +26,9 @@
 ### ECCpy says the data is good, but the fit is terrible
 * Very rarely, the combination of the Hill equation and python's least-squares fitting algorithm fails completely.
 * This can occur where there is a large gap between the secondlast and last dose
+
+![example_no_fit](https://github.com/teese/eccpy/blob/master/docs/images/example_no_fit.png)
+
 * Try deleting the offending first or last datapoints from your input data (they are invariably outside the range of the LD50)
 * Email examples to us.
 
