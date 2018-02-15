@@ -14,9 +14,9 @@ To run ECCpy we recommend installing the Anaconda python distribution. This incl
 * if the output includes a version number, python is correctly installed
 ![Windows_system32_cmd_test_python](https://github.com/teese/eccpy/blob/master/docs/images/Windows_system32_cmd_test_python.exe.png)
 * if the output is `python is not recognized as a an internal or external command`
- * find the python exe file (typically `C:\Anaconda3\python.exe`)
- * copy the full path `C:\Anaconda3\python.exe`
- * paste into the console (right-click, "paste"), hit enter
-  * if python starts, and the python prompt is shown `>>>`, python is installed correctly, but windows environmental variables do not correctly point to the python exe file. Follow instructions on "setup windows environmental variables".
+    * find the python exe file (typically `C:\Anaconda3\python.exe`)
+    * copy the full path `C:\Anaconda3\python.exe`
+    * paste into the console (right-click, "paste"), hit enter
+    * if python starts, and the python prompt is shown `>>>`, python is installed correctly, but windows environmental variables do not correctly point to the python exe file. Follow instructions on "setup windows environmental variables".
 
 ### NEXT STEP: [[Updating python]]
