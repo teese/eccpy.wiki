@@ -17,9 +17,11 @@ eccpy.run_curvefit(settings)
 ```
 <br />
 The fitted curves are shown in the .png images. The list of calculated EC50 values are saved in excel and csv.
+
 ![curve_fit_output_sample3](https://github.com/teese/eccpy/blob/master/docs/images/curve_fit_output_sample3.png)
 <br /><br />
 A summary figure for each day/experiment is created. Curve-fitting is accompanied by a judgefit program, that examines the quality of the curve fitting and EC50 value. Samples with a red letter code in the barchart x-axis (e.g. AB, sample 2) have been automatically judged by ECCpy as low quality..
+
 ![generated_data_0EC50_analysis_fig](https://github.com/teese/eccpy/blob/master/docs/images/generated_data_0EC50_analysis_fig.png)
 <br /><br />
 In the list of quality filters on the right-hand-side, the red "r_squared" and "std_highdose_datapoints" show that for these filters, the fitted curve did not meet the user-defined quality threshold (as defined in the settings excel file). If the data fails to meet any of the thresholds, the EC50 is marked as red, and is excluded from the analysis program that compares data from multiple experiments. The curve is shown with both the original x- and y-axes (top left) and with normalised axes between 0 and 1 (bottom left).
