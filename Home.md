@@ -1,6 +1,6 @@
 Welcome to the eccpy wiki.
 
-##NEWS
+# NEWS
 **ECCpy is confirmed to work on linux.**
  * tested on Ubuntu 14.04 LTS
  * .xlsx settings file edited and saved with LibreOffice
