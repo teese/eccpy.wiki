@@ -1,11 +1,14 @@
 ![samplenames](https://github.com/teese/eccpy/blob/master/docs/images/ECCpy_settings_template_samplenames.png)
 
-### Test datafiles
+### For the test datafiles
 * the sample order and shortnames for the test datafiles are already prepared
 * move on to the next step, 
 
-### Your datafiles
-* NOTE: adjusting the samplenames tab is OPTIONAL.
+### For your datafiles
+* using the samplenames tab of the excel settings file is OPTIONAL
+ * controls the standard sample used for normalisation in each day (if normalisation is used)
+ * allows truncation long sample names for automatically created output graphs in the "gather" function, which collects and collates data from multiple experiments.
+* TIP: if you want to use the gather function, use LONG, DESCRIPTIVE SAMPLE NAMES. The gather function uses the unique sample name to combine samples from multiple days.
 
 To alter sample order, and sample names:
 * get a complete list of your samples
