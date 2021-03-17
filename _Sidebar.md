@@ -20,3 +20,6 @@
 
 **Troubleshooting**
 * [[Troubleshooting]]
+
+**Step By Step**
+* [[Step By Step - How to install and run ECCpy (Video)]]
