@@ -2,7 +2,7 @@
 
 **ECCpy Installation**
 * [[Installing python]]
-* [[Win environmental variables]]
+* [[Windows environmental variables]]
 * [[Setup file directories]]
 * [[Downloading ECCpy]]
 * [[Installing ECCpy]]
