@@ -17,4 +17,4 @@ For beginners, we recommend installing the Anaconda python distribution.
     * paste into the console (right-click, "paste"), hit enter
     * if python starts, and the python prompt is shown `>>>`, python is installed correctly, but windows environmental variables do not correctly point to the python exe file. Follow instructions on "setup windows environmental variables".
 
-### NEXT STEP: [[Updating python]]
+### NEXT STEP : [[Setup file directories]]
