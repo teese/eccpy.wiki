@@ -1,4 +1,4 @@
-Windows often has problems locating the python.exe file. 
+Windows often has problems locating the executable python.exe file. 
 
 running:
 
@@ -15,7 +15,7 @@ SOLUTIONS:
 MANUALLY ADDING THE LOCATION OF PYTHON.EXE TO WINDOWS ENVIRONMENTAL VARIABLES
 
 * First copy the folder containing the the relevant exe files
-  * for anaconda python, this is currently C:\Anaconda3
+  * for anaconda python, this is currently C:\Users\YourName\Anaconda3
   * if not, search for python.exe in your computer, right-click and "open folder location". Copy the folder address into a text file.
 * add folder to list of environmental variables (My Computer ‣ Properties ‣ Advanced ‣ Environment Variables)
 * follow the instructions online at [geekswithblogs.net](http://geekswithblogs.net/renso/archive/2009/10/21/how-to-set-the-windows-path-in-windows-7.aspx), [aaronstannard](http://www.aaronstannard.com/post/2012/08/17/How-to-Setup-a-Proper-Python-Environment-on-Windows.aspx), or elsewhere.
